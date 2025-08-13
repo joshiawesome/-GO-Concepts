@@ -1,0 +1,11 @@
+PUT http://localhost:8080/events/7
+content-type: application/json
+
+{
+    "id": 7,
+    "title": "Updated Event",
+    "description": "Updated Event Description",
+    "location": "Updated Event Location",
+    "dateTime": "2025-08-12T12:16:02+05:30"
+}
+    

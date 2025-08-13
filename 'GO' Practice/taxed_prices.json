@@ -1,0 +1,36 @@
+[
+  {
+    "original_price": 1,
+    "tax_config": [
+      {
+        "tax_rate": 0,
+        "taxed_price": 1
+      },
+      {
+        "tax_rate": 10,
+        "taxed_price": 1.1
+      },
+      {
+        "tax_rate": 20,
+        "taxed_price": 1.2
+      }
+    ]
+  },
+  {
+    "original_price": 3,
+    "tax_config": [
+      {
+        "tax_rate": 0,
+        "taxed_price": 3
+      },
+      {
+        "tax_rate": 10,
+        "taxed_price": 3.3
+      },
+      {
+        "tax_rate": 20,
+        "taxed_price": 3.6
+      }
+    ]
+  }
+]

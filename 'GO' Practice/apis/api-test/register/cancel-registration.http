@@ -1,0 +1,3 @@
+DELETE http://localhost:8080/events/6/registrations
+content-type: application/json
+authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRlc3QyQGdtYWlsLmNvbSIsImV4cCI6MTc1NTAwMzYyNSwidXNlcklkIjoyfQ.TxJMMYLHoEWDXie86rL_E0LO_WORtEyH5ACZCPQhA_4
